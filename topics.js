@@ -207,7 +207,6 @@ window.COURSE_TOPICS = [
     "slug": "24-product-motion",
     "title": "Продуктовый моушн: рекламный ролик вокруг одного объекта",
     "tags": [
-      "Актуально",
       "Теория",
       "Практика",
       "Софт"
@@ -235,5 +234,16 @@ window.COURSE_TOPICS = [
       "Софт"
     ],
     "thumbnail": "assets/images/topic-experimental-animation.svg"
+  },
+  {
+    "slug": "27-science-education",
+    "title": "Моушн-дизайн в научной и образовательной коммуникации",
+    "tags": [
+      "Актуально",
+      "Теория",
+      "Практика",
+      "Софт"
+    ],
+    "thumbnail": "assets/images/topic-science-education.svg"
   }
 ];
