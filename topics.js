@@ -198,7 +198,6 @@ window.COURSE_TOPICS = [
     "slug": "23-ready-made-templates",
     "title": "Работа с готовыми шаблонами в After Effects",
     "tags": [
-      "Актуально",
       "Теория",
       "Софт"
     ],
@@ -225,5 +224,16 @@ window.COURSE_TOPICS = [
       "Софт"
     ],
     "thumbnail": "assets/images/topic-infographics.svg"
+  },
+  {
+    "slug": "26-experimental-animation",
+    "title": "Экспериментальные методы анимации",
+    "tags": [
+      "Актуально",
+      "Теория",
+      "Практика",
+      "Софт"
+    ],
+    "thumbnail": "assets/images/topic-experimental-animation.svg"
   }
 ];
