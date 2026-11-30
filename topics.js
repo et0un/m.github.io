@@ -198,6 +198,7 @@ window.COURSE_TOPICS = [
     "slug": "23-ready-made-templates",
     "title": "Работа с готовыми шаблонами в After Effects",
     "tags": [
+      "Актуально",
       "Теория",
       "Софт"
     ],
@@ -207,6 +208,7 @@ window.COURSE_TOPICS = [
     "slug": "24-product-motion",
     "title": "Продуктовый моушн: рекламный ролик вокруг одного объекта",
     "tags": [
+      "Актуально",
       "Теория",
       "Практика",
       "Софт"
@@ -228,7 +230,6 @@ window.COURSE_TOPICS = [
     "slug": "26-experimental-animation",
     "title": "Экспериментальные методы анимации",
     "tags": [
-      "Актуально",
       "Теория",
       "Практика",
       "Софт"
@@ -239,7 +240,6 @@ window.COURSE_TOPICS = [
     "slug": "27-science-education",
     "title": "Моушн-дизайн в научной и образовательной коммуникации",
     "tags": [
-      "Актуально",
       "Теория",
       "Практика",
       "Софт"
