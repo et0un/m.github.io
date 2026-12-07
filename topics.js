@@ -228,11 +228,9 @@ window.COURSE_TOPICS = [
   },
   {
     "slug": "26-experimental-animation",
-    "title": "Экспериментальные методы анимации",
+    "title": "Экспериментальный моушн-дизайн",
     "tags": [
-      "Теория",
-      "Практика",
-      "Софт"
+      "Теория"
     ],
     "thumbnail": "assets/images/topic-experimental-animation.svg"
   },
@@ -240,9 +238,7 @@ window.COURSE_TOPICS = [
     "slug": "27-science-education",
     "title": "Моушн-дизайн в научной и образовательной коммуникации",
     "tags": [
-      "Теория",
-      "Практика",
-      "Софт"
+      "Теория"
     ],
     "thumbnail": "assets/images/topic-science-education.svg"
   }
