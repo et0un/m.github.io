@@ -248,5 +248,15 @@ window.COURSE_TOPICS = [
       "Теория"
     ],
     "thumbnail": "assets/images/topic-spatial-motion.svg"
+  },
+  {
+    "slug": "29-logo-animation",
+    "title": "Анимация логотипа: от формы знака к характеру движения",
+    "tags": [
+      "Теория",
+      "Практика",
+      "Софт"
+    ],
+    "thumbnail": "assets/images/topic-logo-animation.svg"
   }
 ];
