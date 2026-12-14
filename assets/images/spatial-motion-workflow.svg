@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img"><style>text{font-family:Arial,sans-serif;fill:#eee;font-size:21px}.small{font-size:17px;fill:#adb7c5}.label{font-size:25px;font-weight:bold}.line{stroke:#aab8ca;stroke-width:3;fill:none}</style><rect width="100%" height="100%" rx="14" fill="#14171c"/><text x="40" y="50" class="label">Графика, пространство и система показа</text>
+<g fill="#253447" stroke="#6e829c"><rect x="40" y="160" width="260" height="160" rx="12"/><rect x="395" y="160" width="320" height="160" rx="12"/><rect x="810" y="160" width="340" height="160" rx="12"/></g>
+<text x="65" y="205">Создание</text><text x="65" y="245" class="small">Анимация, модели,</text><text x="65" y="274" class="small">материалы, видео</text>
+<text x="420" y="205">Пространственная сборка</text><text x="420" y="245" class="small">Сцена, поверхности, камеры,</text><text x="420" y="274" class="small">маски, калибровка</text>
+<text x="835" y="205">Воспроизведение</text><text x="835" y="245" class="small">Клипы, состояния, таймлайн,</text><text x="835" y="274" class="small">выходы на оборудование</text>
+<path d="M305 240H385l-17-12m17 12l-17 12M720 240H800l-17-12m17 12l-17 12" class="line"/>
+<path d="M160 430H980V330" fill="none" stroke="#ff875d" stroke-width="4" stroke-dasharray="8 7"/><text x="190" y="470" class="small">Отдельно: команды оператора, таймкод, датчики и управление светом</text>
+<path d="M980 150V110H1145" fill="none" stroke="#91d9d4" stroke-width="4"/><text x="850" y="95" class="small">Изображение → проекторы / LED</text></svg>

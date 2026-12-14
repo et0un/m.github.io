@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img"><style>text{font-family:Arial,sans-serif;fill:#eee;font-size:21px}.small{font-size:17px;fill:#adb7c5}.label{font-size:25px;font-weight:bold}.line{stroke:#aab8ca;stroke-width:3;fill:none}</style><rect width="100%" height="100%" rx="14" fill="#14171c"/><text x="40" y="50" class="label">Три выхода по 1920 × 1080 → общий холст 5376 × 1080</text>
+<text x="40" y="97" class="small">Перекрытие между соседними проекторами: 192 пикселя</text>
+<rect x="50" y="155" width="1100" height="110" fill="#263e57"/>
+<rect x="404" y="155" width="39" height="110" fill="#dc9650"/><rect x="758" y="155" width="39" height="110" fill="#dc9650"/>
+<path d="M50 205Q200 140 400 205T800 205T1150 205" stroke="#91d9d4" fill="none" stroke-width="9"/>
+<text x="50" y="145" class="small">0</text><text x="1120" y="145" class="small">5376</text>
+<rect x="50" y="320" width="393" height="65" fill="#263e57" stroke="#bacde2"/><text x="80" y="360">P1: 0–1920</text>
+<rect x="404" y="405" width="393" height="65" fill="#263e57" stroke="#bacde2"/><text x="435" y="445">P2: 1728–3648</text>
+<rect x="758" y="320" width="392" height="65" fill="#263e57" stroke="#bacde2"/><text x="785" y="360">P3: 3456–5376</text>
+<path d="M424 268V314M778 268V314" stroke="#dc9650" stroke-width="3"/>
+<text x="50" y="520" class="small">Повторяющиеся участки холста смешиваются масками яркости на реальной поверхности.</text></svg>

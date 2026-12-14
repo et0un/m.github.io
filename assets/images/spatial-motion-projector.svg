@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img"><style>text{font-family:Arial,sans-serif;fill:#eee;font-size:21px}.small{font-size:17px;fill:#adb7c5}.label{font-size:25px;font-weight:bold}.line{stroke:#aab8ca;stroke-width:3;fill:none}</style><rect width="100%" height="100%" rx="14" fill="#14171c"/><text x="35" y="50" class="label">3D-сцена → камера проектора → двумерный выход</text>
+<text x="40" y="105">Модель и виртуальный свет</text>
+<g stroke="#a9b5c5" stroke-width="2"><path d="M55 250L140 220L210 255L125 285Z" fill="#e2b38b"/><path d="M55 250V350L125 385V285Z" fill="#b17b51"/><path d="M125 285L210 255V355L125 385Z" fill="#414f69"/>
+<path d="M225 215L300 190L365 220L290 250Z" fill="#e2b38b"/><path d="M225 215V310L290 340V250Z" fill="#b17b51"/><path d="M290 250L365 220V315L290 340Z" fill="#414f69"/></g><circle cx="110" cy="155" r="13" fill="#ffc768"/><path d="M110 175L130 220M110 175L260 215" stroke="#ffc768" stroke-width="2"/>
+<path d="M395 280H455l-16-13m16 13l-16 13" class="line"/>
+<text x="465" y="105">Совпадение геометрии</text><rect x="470" y="205" width="80" height="50" fill="#58647a"/><path d="M550 213L570 203V255L550 245Z" fill="#a8b7cc"/><path d="M572 228L735 157M572 228L735 342" stroke="#f2a74e" stroke-width="2"/><rect x="705" y="207" width="50" height="75" fill="#d5b08e"/><text x="465" y="385" class="small">Камера рассчитывает</text><text x="465" y="413" class="small">пиксели из позиции прибора</text>
+<path d="M790 280H845l-16-13m16 13l-16 13" class="line"/>
+<text x="865" y="105">Кадр проектора</text><rect x="860" y="190" width="300" height="180" fill="#030405" stroke="#66768b"/><rect x="885" y="235" width="65" height="95" fill="#b17b51"/><rect x="970" y="222" width="65" height="90" fill="#d5b08e"/><rect x="1055" y="245" width="65" height="85" fill="#e2b38b"/>
+<text x="865" y="413" class="small">Изображение для вывода</text>
+<text x="40" y="505" class="small">Схематично: размеры не масштабные. Невидимые прибору грани не получают проекцию.</text></svg>
