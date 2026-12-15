@@ -1,20 +1,5 @@
 (function () {
   'use strict';
-  document.querySelectorAll('[data-logo-youtube],[data-logo-mux],[data-logo-vimeo]').forEach(function (button) {
-    button.addEventListener('click', function () {
-      var frame = document.createElement('iframe');
-      var youtube = button.getAttribute('data-logo-youtube');
-      var mux = button.getAttribute('data-logo-mux');
-      frame.src = youtube ? 'https://www.youtube-nocookie.com/embed/' + youtube + '?autoplay=1'
-        : mux ? 'https://player.mux.com/' + mux
-        : 'https://player.vimeo.com/video/' + button.getAttribute('data-logo-vimeo') + '?autoplay=1&dnt=1';
-      frame.title = button.textContent.trim();
-      frame.allow = 'autoplay; fullscreen; picture-in-picture; encrypted-media';
-      frame.allowFullscreen = true;
-      frame.referrerPolicy = 'strict-origin-when-cross-origin';
-      button.replaceWith(frame);
-    });
-  });
   var slider = document.getElementById('logoDemoTime');
   var play = document.getElementById('logoDemoPlay');
   var output = document.getElementById('logoDemoFrame');
