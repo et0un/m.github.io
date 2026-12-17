@@ -227,7 +227,6 @@ window.COURSE_TOPICS = [
     "slug": "26-experimental-animation",
     "title": "Экспериментальный моушн-дизайн",
     "tags": [
-      "Актуально",
       "Теория"
     ],
     "thumbnail": "assets/images/topic-experimental-animation.svg"
@@ -236,7 +235,6 @@ window.COURSE_TOPICS = [
     "slug": "27-science-education",
     "title": "Моушн-дизайн в научной и образовательной коммуникации",
     "tags": [
-      "Актуально",
       "Теория"
     ],
     "thumbnail": "assets/images/topic-science-education.svg"
@@ -245,6 +243,7 @@ window.COURSE_TOPICS = [
     "slug": "28-spatial-motion",
     "title": "Моушн-дизайн в пространстве",
     "tags": [
+      "Актуально",
       "Теория"
     ],
     "thumbnail": "assets/images/topic-spatial-motion.svg"
@@ -253,6 +252,7 @@ window.COURSE_TOPICS = [
     "slug": "29-logo-animation",
     "title": "Анимация логотипа: от формы знака к характеру движения",
     "tags": [
+      "Актуально",
       "Теория",
       "Практика",
       "Софт"
