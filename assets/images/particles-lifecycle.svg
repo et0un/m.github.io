@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="550" viewBox="0 0 1200 550" role="img" aria-labelledby="title desc">
+<title id="title">Одна частица: движение и изменение с возрастом</title><desc id="desc">Пунктирная линия показывает путь частицы с ускорением вниз. Четыре кружка обозначают одну и ту же частицу в разные моменты. В конце жизни уменьшаются размер и прозрачность.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10" fill="none" stroke="#9caabb" stroke-width="1.5"/></marker></defs>
+<rect width="1200" height="550" rx="14" fill="#14171c"/><g font-family="Arial,sans-serif" fill="#eee"><text x="44" y="60" font-size="29" font-weight="bold">Рождается один элемент — меняется его состояние</text><text x="44" y="99" font-size="21" fill="#b9c3cf">Кружки показывают одну частицу в разные моменты, а не четыре частицы одновременно.</text>
+<path d="M110 190Q560 130 1020 390" stroke="#8594a8" stroke-width="2" stroke-dasharray="7 8" fill="none" marker-end="url(#arrow)"/>
+<circle cx="110" cy="190" r="26" fill="#ff7445"/><circle cx="390" cy="187" r="26" fill="#ff7445"/><circle cx="700" cy="250" r="19" fill="#ff7445" opacity=".55"/><circle cx="1000" cy="379" r="6" fill="#ff7445" opacity=".15" stroke="#ff7445"/>
+<g font-size="22"><text x="72" y="260">0% жизни</text><text x="342" y="260">30% жизни</text><text x="650" y="325">70% жизни</text><text x="944" y="440">100%</text></g>
+<g font-size="20" fill="#b9c3cf"><text x="55" y="296">Рождение</text><text x="312" y="296">Начальная скорость</text><text x="623" y="361">Тускнеет и уменьшается</text><text x="928" y="474">Исчезает</text></g>
+<path d="M530 220V335" stroke="#9caabb" stroke-width="2" marker-end="url(#arrow)"/><text x="463" y="379" font-size="20" fill="#b9c3cf">Ускорение вниз</text>
+<text x="44" y="513" font-size="21">Траектория, размер и прозрачность — независимые настройки.</text></g></svg>

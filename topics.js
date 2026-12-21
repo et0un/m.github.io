@@ -243,7 +243,6 @@ window.COURSE_TOPICS = [
     "slug": "28-spatial-motion",
     "title": "Моушн-дизайн в пространстве",
     "tags": [
-      "Актуально",
       "Теория"
     ],
     "thumbnail": "assets/images/topic-spatial-motion.svg"
@@ -252,11 +251,30 @@ window.COURSE_TOPICS = [
     "slug": "29-logo-animation",
     "title": "Анимация логотипа: от формы знака к характеру движения",
     "tags": [
-      "Актуально",
       "Теория",
       "Практика",
       "Софт"
     ],
     "thumbnail": "assets/images/topic-logo-animation.svg"
+  },
+  {
+    "slug": "30-particles-ae",
+    "title": "Работа с частицами в After Effects",
+    "tags": [
+      "Актуально",
+      "Теория",
+      "Практика",
+      "Софт"
+    ],
+    "thumbnail": "assets/images/topic-particles-ae.svg"
+  },
+  {
+    "slug": "31-motion-trends-2027",
+    "title": "Тренды в моушн-дизайне на 2027 год",
+    "tags": [
+      "Актуально",
+      "Теория"
+    ],
+    "thumbnail": "assets/images/topic-motion-trends.svg"
   }
 ];
