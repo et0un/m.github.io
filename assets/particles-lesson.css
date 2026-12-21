@@ -1,0 +1,24 @@
+.particle-lab{margin:30px 0 42px;padding:24px;border:1px solid #3b414a;border-radius:12px;background:#14171c}
+.particle-lab h3{margin:0 0 12px;font-size:1.2em}
+.particle-lab p{font-size:.92em;line-height:1.55}
+.particle-lab-views{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:20px 0}
+.particle-lab-views figure{margin:0;min-width:0}
+.particle-lab-views figcaption{font-size:.85em;color:#d4dce6;text-align:left;margin:0 0 9px}
+.particle-lab canvas{display:block;width:100%;height:auto;aspect-ratio:5/3;border:1px solid #374152;border-radius:8px;background:#090e17}
+.particle-lab-count{display:block;color:#aebccd;font-size:.78em;line-height:1.5;margin:8px 0 0;font-variant-numeric:tabular-nums}
+.particle-lab-controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px 26px;margin:22px 0}
+.particle-lab-control{display:block;min-width:0;font-size:.85em}
+.particle-lab-control>span{display:flex;justify-content:space-between;gap:12px;line-height:1.4;margin-bottom:8px}
+.particle-lab-control output{color:#ff956f;font-variant-numeric:tabular-nums;white-space:nowrap}
+.particle-lab input[type=range]{display:block;width:100%;margin:0;accent-color:#ff7445;cursor:pointer;min-height:28px}
+.particle-lab-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:15px 0}
+.particle-lab button{background:#242b36;color:#f5f5f5;border:1px solid #57677b;border-radius:6px;padding:10px 15px;font:inherit;font-size:.8em;cursor:pointer}
+.particle-lab button[aria-pressed=true],.particle-lab button[data-lab-play]{border-color:#ff7445}
+.particle-lab button:hover{background:#343e4c}
+.particle-lab button:focus-visible,.particle-lab input:focus-visible{outline:2px solid #ffd1b6;outline-offset:4px}
+.particle-lab-hint{border-top:1px solid #374152;padding-top:15px;margin-bottom:0!important;color:#b8c5d6}
+.particle-recipe{padding:20px 24px;border-left:3px solid #7fcbd5;background:#14191e;margin:24px 0}
+.particle-recipe p:last-child{margin-bottom:0}
+.final-film.portrait{max-width:680px;margin-left:auto;margin-right:auto}
+.final-film.portrait video{aspect-ratio:9/10;max-height:none}
+@media(max-width:700px){.particle-lab{padding:16px}.particle-lab-views{grid-template-columns:1fr}.particle-lab-controls{grid-template-columns:1fr}.particle-lab canvas{aspect-ratio:5/3}}
